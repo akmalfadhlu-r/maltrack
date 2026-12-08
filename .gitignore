@@ -1,2 +1,3 @@
 uploads/savings/*
 !uploads/savings/.gitkeep
+config/database.php
